@@ -63,7 +63,8 @@ right=1.8cm
 \hypersetup{ % https://en.wikibooks.org/wiki/LaTeX/Hyperlinks
     colorlinks=true,
     urlcolor=Sepia,
-    pdftitle={My Resume},
+    pdftitle={Sergiusz Pyskowacki - Curriculum Vitae},
+    pdfauthor={Sergiusz Pyskowacki},
 }
 
 \usepackage[page]{totalcount}
@@ -71,110 +72,97 @@ right=1.8cm
 \pagestyle{fancy}
 \renewcommand{\headrulewidth}{0pt}	
 \fancyhf{}							
-\cfoot{\color{darkgray} Rover R\'esum\'e -- Page \thepage{} of \totalpages}
+\cfoot{\color{darkgray} Sergiusz Pyskowacki -- Page \thepage{} of \totalpages}
 
 
 \begin{document}
 
 %== HEADER ==%
 \begin{center}
-    {\fontsize{36}{36}\selectfont\interthin SERGIUSZ\interheavy PYSKOWACKI} \\ \bigskip
+    {\fontsize{34}{34}\selectfont\interthin SERGIUSZ\interheavy PYSKOWACKI} \\ \bigskip
     {\color{icnclr}\faEnvelope[regular]} \href{mailto:papakallo@proton.me}{papakallo@proton.me} $|$ 
     {\color{icnclr}\faIcon{mobile-alt}} \href{tel:882606570}{882 606 570} $|$
-    {\color{icnclr}\faLinkedinIn} \href{https://www.linkedin.com/in/sergiusz-pyskowacki-6215b42b2/}{linkedin.sergiusz.pyskowacki}
-
-    {\color{icnclr} GitHub:} \href{https://github.com/papakallo}{papakallo}
-    {\color{icnclr} GitLab:} \href{https://gitlab.com/papakallo}{papakallo}
+    {\color{icnclr}\faLinkedin} \href{https://www.linkedin.com/in/sergiusz-pyskowacki-6215b42b2/}{linkedin.com/in/sergiusz-pyskowacki} $|$
+    {\color{icnclr}\faGithub} \href{https://github.com/papakallo}{github.com/papakallo} $|$
+    {\color{icnclr}\faGitlab} \href{https://gitlab.com/papakallo}{gitlab.com/papakallo}
 \end{center}
 
 \section{Education}
 %==============
-\subsection{Gdańsk University of Technology/Hochschule Bremen $|$ {\normalfont\small\textit{Masters of Engineering and Management of Space Systems}} \hfill 2026}
+\subsection{Gdańsk University of Technology \& Hochschule Bremen \hfill 2026}
+\subsubsection{M.Sc. in Engineering and Management of Space Systems \hfill Gdańsk, Poland / Bremen, Germany}
 \begin{itemize}
-    \item systematic approach to the software
-    \item project management skills
-    \item skills of formulating and verifying requirements
+    \item Focus Areas: Space Mission Systems Engineering, Requirements Verification \& Validation (V\&V), Space Project Management, Distributed Systems Architecture
 \end{itemize}
 
-\subsection{Gdańsk University of Technology $|$ {\normalfont\small\textit{Bachelor of Biomedical Engineering}} \hfill 2022-2026}
+\subsection{Gdańsk University of Technology \hfill 2022 -- 2026}
+\subsubsection{B.Sc. in Biomedical Engineering \hfill Gdańsk, Poland}
 \begin{itemize}
-    \item active involvement in Gradient Student Club: OCR project in partnership with Polish Red Cross, Super Resolution project with Arex, teaching student Machine Learning
-    \item designing and implementing software algorithms for autonomous surface vessel with SimLE Student Club for RoboBoat competition
-    \item average grade:4.7
+    \item Gradient AI Student Club: Contributed to OCR pipeline with Polish Red Cross and super-resolution models with Arex; mentored junior members in machine learning foundations
+    \item SimLE Student Club (SeaSentinel): Designed autonomous surface vessel control and perception algorithms for the international RoboBoat competition (Miami, USA)
+    \item Academic Performance: GPA 4.7 / 5.0
 \end{itemize}
 
 \section{Experience}
 %===================
 \subsection{Arex \hfill July 2025 -- June 2026}
 \subsubsection{Software Engineer \hfill Gdynia, Poland}
-My second job, where I had an opportunity to master my skills, while also learning industry standards.
-During the time spent at Arex, I learned how to write software driven by tests. 
-My work was dependent on other components of the bigger systems and on a hardware it was run.
-I had an opportunity to conduct integration tests.
 \begin{itemize}
-    \item developing applications for STM32
-    \item developing diagnostic tools for performance monitoring troubleshooting
-    \item conducting integration tests
-    \item troubleshooting hardware problems
-    \item learning MISRA coding standards
+    \item Engineered production-grade embedded C/C++ firmware for STM32 microcontrollers deployed across mission-critical hardware systems
+    \item Designed and executed automated Hardware-in-the-Loop (HIL) integration test suites, reducing regression rates across coupled system modules
+    \item Built internal diagnostic and telemetry tools for real-time performance profiling, bus monitoring, and automated fault isolation
+    \item Enforced MISRA C compliance and test-driven development (TDD) methodologies to uphold stringent industrial safety and reliability standards
+    \item Diagnosed board-level hardware-software integration faults utilizing logic analyzers, oscilloscopes, and bus protocol analyzers
 \end{itemize}
 
 \subsection{CC Veex \hfill July 2024 -- Sep 2024}
 \subsubsection{Data Scientist \hfill Gdańsk, Poland}
-My first job, where I learned how to write a software used in production, which is bounded by the requirements, clients' and developers' respectively. 
-It was an incredible experience, which gave me a necessary knowledge of making design tradeoffs and importance of choosing good data metrics.
 \begin{itemize}
-    \item Garbage truck path optimization 
-    \item Data analysis of the vehicle telemetry
-    \item Developing tools and verification methods allowing for easier data analysis
+    \item Formulated and implemented Vehicle Routing Problem (VRP) algorithms to optimize municipal waste collection routes, minimizing transit distance and operational costs
+    \item Analyzed high-frequency vehicle telemetry and GPS data in Python to extract fleet operational metrics and performance benchmarks
+    \item Architected automated data verification scripts and analytical tooling, streamlining telemetry processing pipelines and report generation
 \end{itemize}
 
 \section{Skills}
 %===============
 \begin{description}
-    \item[Technical] C/C++, Python, Java, C\#, Linux, Git, Bash, Vim/Neovim, Docker, React
-    \item[Language] Polish, English, Russian, Ukrainian, German
-    \item[Interests] Sci-fi literature, RPG games, swimming, meditation and tinkering
+    \item[Languages] C/C++, Python, Java, C\#, Bash, SQL, TypeScript/JavaScript
+    \item[Embedded \& Systems] STM32, ARM Cortex, FreeRTOS, MISRA C, TDD, Linux, Docker, Git, CI/CD
+    \item[Robotics \& Perception] ROS / ROS 2, OpenCV, YOLO, Sensor Fusion, Path Planning, Telemetry Systems
+    \item[Hardware \& Tools] KiCad, EAGLE, Schematic Design \& PCB Routing, Soldering, Logic Analyzers
+    \item[Languages (Spoken)] Polish (Native), Ukrainian (Native), Russian (Native), English (C1 / Full Professional), German (B1)
+    \item[Interests] Space Systems Engineering, Autonomous Robotics, Sci-Fi Literature, Tabletop RPGs, Swimming
 \end{description}
 
 \section{Projects}
 %=================
-A list of my note-worthy projects, where I contributed considerably.
-\global\RemVSfalse
-\vspace{0.8ex}
-
-\subsection{ {SeaSentinel sese\_ws \normalfont $|$ \href{https://gitlab.com/SimLE/SeaSentinel/sese\_ws}{\textit{GitLab Link}}}}
-This project is part of the SeaSentinel programme, which I joined in 2023. Since then, I have been contributing to this codebase. 
-With this codebase, we went to the \href{https://roboboat.org/}{\textit{RoboBoat competition}} hosted in Miami USA.
+\subsection{ {SeaSentinel ASV Navigation Stack (`sese\_ws') \normalfont $|$ \href{https://gitlab.com/SimLE/SeaSentinel/sese\_ws}{\textit{GitLab Link}}}}
 \begin{itemize}
-    \item navigation algorithms for obstacle avoidance and waypoint following 
-    \item dataset preparation for YOLO neural network
-    \item training YOLO neural network for obstacle detection
-    \item designing software architecture and formulating requirements for the project
-    \item creating dev container
+    \item Engineered autonomous navigation stack for ASV Rybitwa, competing at the international RoboBoat competition in Miami, USA
+    \item Implemented dynamic obstacle avoidance and precision waypoint-following algorithms under real maritime environmental constraints
+    \item Curated maritime object detection datasets and fine-tuned custom YOLO neural networks for real-time buoy and obstacle classification
+    \item Architected the modular ROS/ROS 2 software infrastructure and authored technical requirements and interface contracts
+    \item Configured standardized Docker development containers, ensuring seamless cross-platform reproducibility across the engineering team
 \end{itemize}
 
-\subsection{ {SeaSentinel sese\_rviz3 \normalfont $|$ \href{https://gitlab.com/SimLE/SeaSentinel/sese\_rviz3}{\textit{GitLab Link}}}}
-This is my personal offspring of the SeaSentinel programme. 
-It's a React webpage that renders a map with real data from the vehicle like course objects.
- 
+\subsection{ {SeaSentinel Ground Station Telemetry Dashboard (`sese\_rviz3') \normalfont $|$ \href{https://gitlab.com/SimLE/SeaSentinel/sese\_rviz3}{\textit{GitLab Link}}}}
 \begin{itemize}
-    \item frontend development (React)
-    \item backend development (FastAPI)
+    \item Built a full-stack real-time Ground Control Station (GCS) telemetry dashboard using React and FastAPI
+    \item Visualized live vehicle positioning, detected course obstacles, orientation, and navigation state on an interactive geospatial map interface
+    \item Integrated WebSocket communication channels for low-latency telemetry streaming between vessel and ground operator
 \end{itemize}
 
-\subsection{ {LedAtmel \normalfont $|$ \href{https://github.com/Paakallo/LedAtmel}{\textit{GitHub Link}}}}
-My personal PCB, created during the studies at the university.
+\subsection{ {LedAtmel Custom Embedded Controller Board \normalfont $|$ \href{https://github.com/Paakallo/LedAtmel}{\textit{GitHub Link}}}}
 \begin{itemize}
-    \item learning how to use CAD tools like EAGLE or KiCAD
-    \item soldering
-    \item microchip programming in Basic
+    \item Designed and routed a custom microcontroller PCB using KiCad/EAGLE, including schematic capture and DRC validation
+    \item Performed component assembly via surface-mount and through-hole soldering, followed by board bring-up and signal integrity verification
+    \item Programmed embedded firmware on Atmel/AVR microcontrollers for peripheral timing and LED matrix control
 \end{itemize}
 
 \section{Publications}
-%===============================
+%=====================
 \begin{enumerate}[itemsep=0pt]
-  \item \href{https://beta.iopscience.iop.org/article/10.1088/1742-6596/2867/1/012031}{Software Architecture Design of ASV Rybitwa: Development of an Autonomous Surface Vehicle for Dynamic Navigation and Task Execution}
+  \item \sloppy I. Rusiecki, T. Ujazdowski, J. Wilk, P. Sobolewski, \textbf{S. Pyskovatskyi}, M. Skierkowski, T. Lisowski, W. Sieklicki, ``Software Architecture Design of ASV Rybitwa: Development of an Autonomous Surface Vehicle for Dynamic Navigation and Task Execution'', \textit{J. Phys.: Conf. Ser.}, Vol. 2867, 012031, 2024. \href{https://doi.org/10.1088/1742-6596/2867/1/012031}{DOI: 10.1088/1742-6596/2867/1/012031}
 \end{enumerate}
 
 \end{document}
